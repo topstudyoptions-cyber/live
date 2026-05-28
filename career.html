@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Counsellor | Top Study Options</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="career.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="header.css">
+</head>
+<body>
+    <college-header></college-header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow"><i class="fa-solid fa-compass"></i> Career Counsellor</span>
+                <h1>Talk with an expert adviser and choose your career with confidence.</h1>
+                <p>Get personal guidance for colleges, courses, exams, skills, and career paths based on your interests, marks, budget, and goals.</p>
+                <div class="hero-actions">
+                    <a href="#counsellorForm" class="btn primary"><i class="fa-solid fa-headset"></i> Book Free Guidance</a>
+                    <a href="#careerPaths" class="btn secondary"><i class="fa-solid fa-route"></i> Explore Paths</a>
+                </div>
+                <div class="trust-row">
+                    <div><strong>1:1</strong><span>Expert Support</span></div>
+                    <div><strong>24hr</strong><span>Response Time</span></div>
+                    <div><strong>100%</strong><span>Student Focused</span></div>
+                </div>
+            </div>
+
+            <div class="counsellor-panel">
+                <img class="hero-img" src="mentor.jpg" alt="Career adviser mentoring student">
+                <div class="advisor-card">
+                    <div class="advisor-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <div>
+                        <strong>Expert Adviser Online</strong>
+                        <p>Course selection, college shortlist, exam roadmap</p>
+                    </div>
+                </div>
+                <div class="mini-card card-one">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>College Matching</span>
+                </div>
+                <div class="mini-card card-two">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Career Roadmap</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="support-strip">
+            <div>
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                <h3>Profile Analysis</h3>
+                <p>We understand your interests, strengths, academic score, and preferred city.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-list-check"></i>
+                <h3>Personal Shortlist</h3>
+                <p>Get courses and colleges that match your goals instead of random options.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-comments"></i>
+                <h3>Expert Guidance</h3>
+                <p>Talk with an adviser for admission, fees, exams, and future scope.</p>
+            </div>
+        </section>
+
+        <section class="counsellor-section" id="counsellorForm">
+            <div class="section-heading">
+                <span>Start Here</span>
+                <h2>Get your career guidance plan</h2>
+                <p>Fill the form and our adviser will help you choose the right path.</p>
+            </div>
+
+            <div class="counsellor-grid">
+                <form class="guidance-form" id="guidanceForm">
+                    <div class="form-row">
+                        <label>
+                            Full Name
+                            <input type="text" id="studentName" placeholder="Enter your name" required>
+                        </label>
+                        <label>
+                            Mobile Number
+                            <input type="tel" id="studentPhone" placeholder="Enter mobile number" required>
+                        </label>
+                    </div>
+
+                    <div class="form-row">
+                        <label>
+                            Current Class / Course
+                            <select id="studentLevel" required>
+                                <option value="">Select level</option>
+                                <option>10th Student</option>
+                                <option>12th Science</option>
+                                <option>12th Commerce</option>
+                                <option>12th Arts</option>
+                                <option>Graduate</option>
+                                <option>Post Graduate</option>
+                            </select>
+                        </label>
+                        <label>
+                            Preferred City
+                            <input type="text" id="studentCity" placeholder="Surat, Ahmedabad, Delhi...">
+                        </label>
+                    </div>
+
+                    <label>
+                        Interest Area
+                        <div class="interest-grid" id="interestGrid">
+                            <button type="button" data-interest="Engineering">Engineering</button>
+                            <button type="button" data-interest="Management">Management</button>
+                            <button type="button" data-interest="Medical">Medical</button>
+                            <button type="button" data-interest="Science">Science</button>
+                            <button type="button" data-interest="IT & Software">IT & Software</button>
+                            <button type="button" data-interest="Not Sure">Not Sure</button>
+                        </div>
+                    </label>
+
+                    <label>
+                        What guidance do you need?
+                        <textarea id="studentGoal" rows="4" placeholder="Example: I want a good college in Surat for computer science with placement support."></textarea>
+                    </label>
+
+                    <button class="submit-btn" type="submit">
+                        <i class="fa-solid fa-paper-plane"></i> Get Guidance Plan
+                    </button>
+                </form>
+
+                <aside class="guidance-result" id="guidanceResult">
+                    <span class="result-label">Your adviser preview</span>
+                    <h3>Tell us about your goal</h3>
+                    <p>Select an interest and submit the form to see a suggested counselling plan.</p>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Best course direction</li>
+                        <li><i class="fa-solid fa-check"></i> College shortlist steps</li>
+                        <li><i class="fa-solid fa-check"></i> Exam and admission roadmap</li>
+                    </ul>
+                    <a class="whatsapp-btn" id="whatsappBtn" href="https://wa.me/911234567890?text=I%20need%20career%20counselling" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Talk on WhatsApp
+                    </a>
+                </aside>
+            </div>
+        </section>
+
+        <section class="paths-section" id="careerPaths">
+            <div class="section-heading dark">
+                <span>Career Paths</span>
+                <h2>Popular guidance tracks</h2>
+                <p>Choose a direction and our counsellor will help you compare options clearly.</p>
+            </div>
+            <div class="path-grid">
+                <article class="path-card">
+                    <img src="mern.jpg" alt="Technology career">
+                    <div>
+                        <span>Technology</span>
+                        <h3>Software, AI & Data</h3>
+                        <p>B.Tech CSE, BCA, B.Sc IT, Data Science, AI and full-stack careers.</p>
+                    </div>
+                </article>
+                <article class="path-card">
+                    <img src="smartclass.jpg" alt="Science learning">
+                    <div>
+                        <span>Science</span>
+                        <h3>Research & Lab Careers</h3>
+                        <p>Physics, chemistry, biotechnology, pharmacy, forensic science and more.</p>
+                    </div>
+                </article>
+                <article class="path-card">
+                    <img src="Graduate.jpg" alt="Management career">
+                    <div>
+                        <span>Management</span>
+                        <h3>Business & Leadership</h3>
+                        <p>BBA, MBA, finance, marketing, HR, analytics and entrepreneurship routes.</p>
+                    </div>
+                </article>
+                <article class="path-card">
+                    <img src="student.jpg" alt="Student planning future">
+                    <div>
+                        <span>Confused?</span>
+                        <h3>Career Discovery</h3>
+                        <p>For students who need help comparing fields and understanding future scope.</p>
+                    </div>
+                </article>
+                <article class="path-card" onclick="location.href='gujarat-colleges.html'" style="cursor: pointer; border: 1.5px solid rgba(255, 122, 0, 0.25);">
+                    <img src="moderncampus.jpg" alt="Gujarat Colleges">
+                    <div>
+                        <span style="color: #ff8a00;"><i class="fa-solid fa-star"></i> State Special</span>
+                        <h3>Gujarat Colleges 2026</h3>
+                        <p>Explore top colleges in Gujarat, including IIT, IIM, DA-IICT, Nirma, and LDCE with ACPC counselling guide.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="process-section">
+            <div class="section-heading">
+                <span>How It Works</span>
+                <h2>Simple counselling process</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-step active">
+                    <strong>01</strong>
+                    <h3>Share Details</h3>
+                    <p>Tell us your class, marks, city, budget, and interests.</p>
+                </div>
+                <div class="timeline-step">
+                    <strong>02</strong>
+                    <h3>Expert Call</h3>
+                    <p>Talk with an adviser who explains realistic options.</p>
+                </div>
+                <div class="timeline-step">
+                    <strong>03</strong>
+                    <h3>Roadmap</h3>
+                    <p>Get course, college, exam, and admission next steps.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <college-footer></college-footer>
+
+    <script src="footer.js"></script>
+    <script src="career.js"></script>
+    <script src="script.js"></script>
+    <script src="header.js"></script>
+</body>
+</html>
+
+
+

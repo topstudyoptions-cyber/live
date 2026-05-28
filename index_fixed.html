@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Study Options | Discover Your Future</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+<college-header></college-header>
+<section class="hero-master-container">
+    <div class="slider-wrapper">
+        
+        <div class="hero-panel active" id="panel-1">
+            <div class="panel-inner">
+                <div class="panel-text">
+                    <span class="pill-tag anim-item">Admissions Open 2026</span>
+                    <h1 class="bold-title anim-item delay-1">Unlock Your <br> <span class="gold-glow">Potential.</span></h1>
+                    <p class="panel-p anim-item delay-2">Access premium courses and fast-track your admission process with expert guidance.</p>
+                    <div class="search-wrap anim-item delay-3">
+                        <div class="search-box">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <input type="text" id="heroSearch1" placeholder="Search courses...">
+                        </div>
+                        <button class="action-btn interactive-btn" onclick="handleHeroSearch(1)">
+                            <span class="btn-text">Apply Now</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div> <div class="panel-img-wrapper anim-item">
+                    <div class="panel-img">
+                        <img src="University.jpg" alt="University">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-panel" id="panel-2">
+            <div class="video-container">
+                <video autoplay muted loop playsinline class="bg-video">
+                    <source src="youtube.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+
+            <div class="panel-inner">
+                <div class="panel-text">
+                    <span class="pill-tag neon-border anim-1">Premium Career Path 2026</span>
+                    <h1 class="bold-title anim-2">Shape Your <br> <span class="obsidian-glow">Excellence.</span></h1>
+                    <p class="panel-p anim-3">Connect with global elite universities. Real-time mentorship for a world-class future.</p>
+                    <div class="search-wrap glass-morphism anim-4">
+                        <div class="search-box">
+                            <i class="fa-solid fa-earth-americas"></i>
+                            <input type="text" id="heroSearch2" placeholder="Search global courses...">
+                        </div>
+                        <button class="action-btn obsidian-btn interactive-btn" onclick="handleHeroSearch(2)">
+                            <span class="btn-text">Explore Now</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="panel-visual anim-5">
+                    <div class="floating-glass-card">
+                        <i class="fa-solid fa-award"></i>
+                        <h3>World Class <br> Mentorship</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="dot-navigation">
+        <span class="nav-dot active" onclick="switchPanel(1)"></span>
+        <span class="nav-dot" onclick="switchPanel(2)"></span>
+    </div>
+</section>
+<section class="premium-hero-light">
+    <div class="light-blob"></div> 
+    
+    <div class="container">
+        <div class="hero-content">
+            <h4 class="reveal-text">START YOUR JOURNEY</h4>
+            <h1 class="romit">
+                BECOME <span class="outline-text-dark">THE NEXT</span> <br>
+                <span class="highlight-purple">TECH ICON</span>
+            </h1>
+            <p class="desc-text">High-impact degrees designed for the modern world. Bridge the gap between learning and earning.</p>
+            
+            <div class="stats-row">
+                <div class="stat-item"><strong>500+</strong> <span>Brands</span></div>
+                <div class="stat-item"><strong>250+</strong> <span>Partners</span></div>
+            </div>
+        </div>
+
+        <div class="visual-element">
+            <div class="floating-card-light">
+                <div class="card-header">
+                    <div class="profile-dots"><span></span><span></span><span></span></div>
+                </div>
+                <div class="image-container">
+                    <img src="student.jpg" alt="Student Success">
+                </div>
+                <div class="card-footer">
+                    <div class="offer-badge">PLACEMENT READY</div>
+                    <div class="likes"><i class="fas fa-check-circle"></i> Verified</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="loop-wrapper">
+        <div class="loop-track">
+            <div class="f-card-light">
+                <div class="f-icon-light purple-bg"><i class="fas fa-laptop-code"></i></div>
+                <div class="f-info"><h3>Live Projects</h3><p>Real-world training.</p></div>
+            </div>
+            <div class="f-card-light">
+                <div class="f-icon-light gold-bg"><i class="fas fa-trophy"></i></div>
+                <div class="f-info"><h3>Placement</h3><p>Top MNC network.</p></div>
+            </div>
+            <div class="f-card-light">
+                <div class="f-icon-light purple-bg"><i class="fas fa-users"></i></div>
+                <div class="f-info"><h3>Mentorship</h3><p>Expert guidance.</p></div>
+            </div>
+            <div class="f-card-light">
+                <div class="f-icon-light gold-bg"><i class="fas fa-certificate"></i></div>
+                <div class="f-info"><h3>Certification</h3><p>Global recognition.</p></div>
+            </div>
+            <div class="f-card-light">
+                <div class="f-icon-light purple-bg"><i class="fas fa-globe"></i></div>
+                <div class="f-info"><h3>Hackathons</h3><p>Global exposure.</p></div>
+            </div>
+            
+            <div class="f-card-light">
+                <div class="f-icon-light purple-bg"><i class="fas fa-laptop-code"></i></div>
+                <div class="f-info"><h3>Live Projects</h3><p>Real-world training.</p></div>
+            </div>
+            <div class="f-card-light">
+                <div class="f-icon-light gold-bg"><i class="fas fa-trophy"></i></div>
+                <div class="f-info"><h3>Placement</h3><p>Top MNC network.</p></div>
+            </div>
+            </div>
+    </div>
+</section>
+
+<!-- department section -->
+<section class="explore-section">
+   <div class="section-header">
+    <span class="top-label">CHOOSE YOUR PATH</span>
+    <h2 class="main-title">
+        Explore all our <span class="highlight">Departments</span>
+    </h2>
+    <div class="header-line"></div>
+    <p class="section-desc">Discover specialized courses tailored to your career goals and interests.</p>
+</div>
+    <div class="path-showcase">
+        <div class="path-copy">
+            <span class="path-kicker">Career-ready tracks</span>
+            <h3>Pick a field, compare colleges, and see where it can take you.</h3>
+            <p>Browse popular streams with top colleges, locations, and career-focused specializations in one beautiful view.</p>
+        </div>
+        <div class="path-images">
+            <img class="path-img-main" src="moderncampus.jpg" alt="Modern college campus">
+            <img class="path-img-small path-img-one" src="mern.jpg" alt="Technology learning">
+            <img class="path-img-small path-img-two" src="Graduate.jpg" alt="Graduation success">
+        </div>
+    </div>
+    <!-- Tabs -->
+    <div class="dept-tabs-wrapper">
+    <button class="dept-btn active" data-dept="engineering">
+        <span class="btn-text">Engineering</span>
+    </button>
+    <button class="dept-btn" data-dept="law">
+        <span class="btn-text">Law</span>
+    </button>
+    <button class="dept-btn" data-dept="arts">
+        <span class="btn-text">Arts</span>
+    </button>
+    <button class="dept-btn" data-dept="technology">
+        <span class="btn-text">Technology</span>
+    </button>
+</div>
+    
+
+    <!-- Sub Heading -->
+    <h3 class="section-subtitle" id="deptTitle">Engineering Fields</h3>
+
+    <!-- Cards -->
+    <div class="cards-container">
+        <div class="sub-dept-grid" id="cardsContainer"></div>
+    </div>
+</section>
+<!-- 🔥 YAHAN ADD KAR -->
+
+
+<!-- 🌟 PREMIUM FEATURES MOSAIC SECTION -->
+<section class="premium-features-section">
+    <div class="features-header">
+        <span class="f-badge">Why Top Study Options?</span>
+        <h2 class="f-title">Crafting Your <span class="highlight">Success Story</span></h2>
+        <p class="f-subtitle">We don't just find you a college; we build your entire professional trajectory with precision and care.</p>
+    </div>
+    
+    <div class="features-mosaic">
+        <!-- Main Large Card -->
+        <div class="f-item item-large">
+            <div class="f-overlay"></div>
+            <img src="moderncampus.jpg" alt="Modern Campus">
+            <div class="f-content">
+                <span class="f-tag">Innovation</span>
+                <h3>Global Campus Exposure</h3>
+                <p>Partnerships with 250+ International Universities across 4 continents. Learn from the best minds globally.</p>
+                <button class="f-action-btn">Explore Global Programs <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+        
+        <!-- Small Tech Card -->
+        <div class="f-item item-small purple-glass">
+            <div class="f-icon"><i class="fas fa-microchip"></i></div>
+            <h3>AI-Driven Matching</h3>
+            <p>Our neural network analyzes 50,000+ data points to find your perfect academic fit.</p>
+        </div>
+        
+        <!-- Small Expert Card -->
+        <div class="f-item item-small gold-glass">
+            <div class="f-icon"><i class="fas fa-user-tie"></i></div>
+            <h3>Industry Mentors</h3>
+            <p>Direct access to CEOs and Tech Leads from top-tier MNCs for real-world guidance.</p>
+        </div>
+        
+        <!-- Medium Placement Card -->
+        <div class="f-item item-medium">
+            <div class="f-inner-content">
+                <div class="f-badge-mini">Placement Excellence</div>
+                <h3>100% Placement Support</h3>
+                <p>Bridging the gap between your graduation and your dream career at Fortune 500 companies.</p>
+                <div class="f-stats-row">
+                    <div class="f-stat">
+                        <span class="stat-num">50L+</span>
+                        <span class="stat-lab">Highest CTC</span>
+                    </div>
+                    <div class="f-stat">
+                        <span class="stat-num">15L</span>
+                        <span class="stat-lab">Avg Package</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="after-grad-section">
+    <div class="grad-container">
+        <div class="grad-flex">
+            <div class="grad-text">
+                <h2 class="grad-title">What happens <br> <span>after graduation?</span></h2>
+                <p class="grad-desc">Based on a survey of 5,000+ graduates who transformed their careers with us.</p>
+            </div>
+
+            <div class="grad-stats-grid">
+                <div class="stat-card purple-glow">
+                    <h3>87%</h3>
+                    <p>got a hike within a year of graduating</p>
+                </div>
+                <div class="stat-card gold-glow">
+                    <h3>9 in 10</h3>
+                    <p>said their degree opened many doors</p>
+                </div>
+                <div class="stat-card gold-glow">
+                    <h3>3 in 4</h3>
+                    <p>got an offer within a year of graduation</p>
+                </div>
+                <div class="stat-card purple-glow">
+                    <h3>92%</h3>
+                    <p>referred a friend or family member</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="company-loop">
+            <p class="loop-tag">TOP COMPANIES HIRING FROM OUR PARTNER UNIVERSITIES</p>
+            <div class="logo-slider">
+                <div class="logo-track">
+                    <img src="logo1.jpg" alt="Company">
+                    <img src="logo2.jpg" alt="Company">
+                    <img src="logo3.jpg" alt="Company">
+                    <img src="logo4.jpg" alt="Company">
+                    <img src="logo5.jpg" alt="Company">
+                    <img src="logo6.jpg" alt="Company">
+                    <img src="logo7.jpg" alt="Company">
+                    <img src="logo8.jpg" alt="Company">
+                    <img src="logo9.jpg" alt="Company">
+                    <img src="logo10.jpg" alt="Company">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="simple-interactive">
+  <div class="bunny-header">
+    <div class="bunny-badge">LEAP INTO THE FUTURE</div>
+    <h2 class="bunny-main-title">
+        Start Your <span class="bunny-highlight">Tech Journey</span>
+    </h2>
+    <div class="bunny-line-spacer"></div>
+    <p class="bunny-subtitle">Accelerate your career with industry-expert courses and 100% placement assistance.</p>
+</div>
+    <div class="interactive-container">
+        <div class="cards-side">
+            <div class="simple-card active" onmouseenter="changeStage(this, 'img1')">
+                <div class="gold-indicator"></div>
+                <h3>MERN Stack Mastery</h3>
+                <p>Master MongoDB, Express, React, and Node.js with real-world projects.</p>
+            </div>
+
+            <div class="simple-card" onmouseenter="changeStage(this, 'img2')">
+                <div class="gold-indicator"></div>
+                <h3>Industry Certifications</h3>
+                <p>Earn certificates that are recognized by top IT companies globally.</p>
+            </div>
+
+            <div class="simple-card" onmouseenter="changeStage(this, 'img3')">
+                <div class="gold-indicator"></div>
+                <h3>1-on-1 Mentorship</h3>
+                <p>Get personalized guidance from industry experts to build your career.</p>
+            </div>
+        </div>
+
+        <div class="image-side">
+            <div class="img-wrapper">
+                <img src="default-image.png" id="main-display-img" alt="Feature Image">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="campus-ecosystem">
+    <div class="eco-header">
+        <h2 class="eco-title">Beyond the <span>Classroom</span></h2>
+        <p class="eco-sub">Experience a campus life designed for the innovators of tomorrow.</p>
+    </div>
+
+    <div class="bento-grid">
+        <div class="bento-item main-feature purple-glow">
+            <div class="bento-content">
+                <span class="tag">Placement Excellence</span>
+                <h3>40+ LPA Highest Package</h3>
+                <p>Hamare graduates Microsoft, Google aur Amazon jaise tech giants mein lead kar rahe hain.</p>
+            </div>
+            <div class="bento-bg-icon">🚀</div>
+        </div>
+
+        <div class="bento-item tall-feature gold-glow">
+            <div class="bento-content">
+                <span class="tag">Infrastructure</span>
+                <h3>World-Class Smart Campus</h3>
+                <p>24/7 High-speed Wi-Fi, modern labs aur digital library ke saath tech-enabled environment.</p>
+            </div>
+            <div class="bento-bg-icon">🏛️</div>
+        </div>
+
+        <div class="bento-item small-feature purple-glow">
+            <div class="bento-content">
+                <h3>Global Events</h3>
+                <p>Regular Hackathons aur Tech-Fests.</p>
+            </div>
+        </div>
+
+        <div class="bento-item small-feature gold-glow">
+            <div class="bento-content">
+                <h3>Expert Faculty</h3>
+                <p>Ph.D. holders aur Industry veterans.</p>
+            </div>
+        </div>
+
+        <div class="bento-item wide-feature purple-glow">
+            <div class="bento-content">
+                <div class="flex-content">
+                    <div>
+                        <h3>Start-up Incubation Cell</h3>
+                        <p>Apne ideas ko reality mein badlein hamare entrepreneurship support ke saath.</p>
+                    </div>
+                    <button class="eco-btn">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="college-explorer">
+    <div class="explorer-header">
+        <h2 class="explorer-title">Find Your Perfect <span>Campus Experience</span></h2>
+        <p class="explorer-sub">Explore over 15,000+ verified campuses across India with detailed fee structures and placements.</p>
+    </div>
+
+    <div class="college-grid">
+        <div class="college-item">
+            <div class="ribbon-tag gold-tag">TOP ENGINEERING INSTITUTE</div>
+            <div class="college-inner">
+                <div class="college-header-main">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/f/fd/IIT_Delhi_logo.png" alt="IITD Logo" class="uni-logo">
+                    <div class="uni-meta">
+                        <h3>IIT Delhi - Indian Institute of Technology</h3>
+                        <p class="location-text"><i class="fas fa-map-marker-alt"></i> New Delhi, Delhi | ⭐ 4.8</p>
+                    </div>
+                </div>
+                
+                <div class="fee-badge-container">
+                    <div class="fee-item">
+                        <span class="fee-label">Median Fee</span>
+                        <span class="fee-value">₹2,20,000 /yr</span>
+                    </div>
+                    <div class="fee-item">
+                        <span class="fee-label">Courses</span>
+                        <span class="fee-value">12+ Depts</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn-secondary"><i class="fas fa-download"></i> Brochure</button>
+                    <button class="btn-primary">View College <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="college-item">
+            <div class="ribbon-tag purple-tag">#1 BUSINESS SCHOOL</div>
+            <div class="college-inner">
+                <div class="college-header-main">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/IIMA_logo.svg/1200px-IIMA_logo.svg.png" alt="IIMA Logo" class="uni-logo">
+                    <div class="uni-meta">
+                        <h3>IIM Ahmedabad - Management</h3>
+                        <p class="location-text"><i class="fas fa-map-marker-alt"></i> Ahmedabad, Gujarat | ⭐ 4.9</p>
+                    </div>
+                </div>
+                
+                <div class="fee-badge-container">
+                    <div class="fee-item">
+                        <span class="fee-label">Median Fee</span>
+                        <span class="fee-value">₹11,50,000 /yr</span>
+                    </div>
+                    <div class="fee-item">
+                        <span class="fee-label">Courses</span>
+                        <span class="fee-value">5 Specializations</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn-secondary"><i class="fas fa-download"></i> Brochure</button>
+                    <button class="btn-primary">View College <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="college-item">
+            <div class="ribbon-tag blue-tag">MOST POPULAR UNIVERSITY</div>
+            <div class="college-inner">
+                <div class="college-header-main">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/6/62/University_of_Delhi_logo.png" alt="DU Logo" class="uni-logo">
+                    <div class="uni-meta">
+                        <h3>University of Delhi (DU)</h3>
+                        <p class="location-text"><i class="fas fa-map-marker-alt"></i> North Campus, Delhi | ⭐ 4.5</p>
+                    </div>
+                </div>
+                
+                <div class="fee-badge-container">
+                    <div class="fee-item">
+                        <span class="fee-label">Median Fee</span>
+                        <span class="fee-value">₹15,000 /yr</span>
+                    </div>
+                    <div class="fee-item">
+                        <span class="fee-label">Courses</span>
+                        <span class="fee-value">80+ Programs</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn-secondary"><i class="fas fa-download"></i> Brochure</button>
+                    <button class="btn-primary">View College <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="admission-journey">
+    <div class="journey-header">
+        <h2 class="journey-title">Choosing the right college can be <span>confusing</span></h2>
+        <p class="journey-sub">We're here to guide you at every step of your college journey.</p>
+    </div>
+
+    <div class="timeline-master">
+        <div class="progress-track">
+            <div class="progress-bar-bg"></div>
+            <div class="progress-bar-fill" id="progressFill"></div>
+        </div>
+        
+        <div class="steps-container">
+            <div class="step-box" data-step="0">
+                <div class="step-status"><i class="fas fa-check"></i></div>
+                <span class="step-label">Register</span>
+            </div>
+            <div class="step-box" data-step="1">
+                <div class="step-status"><i class="fas fa-check"></i></div>
+                <span class="step-label">Select Course</span>
+            </div>
+            <div class="step-box" data-step="2">
+                <div class="step-status"><i class="fas fa-check"></i></div>
+                <span class="step-label">Fill Application</span>
+            </div>
+            <div class="step-box" data-step="3">
+                <div class="step-status"><i class="fas fa-check"></i></div>
+                <span class="step-label">Upload Documents</span>
+            </div>
+            <div class="step-box" data-step="4">
+                <div class="step-status">5</div>
+                <span class="step-label">Make Payment</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="feature-grid-journey">
+        <div class="journey-card">
+            <div class="card-text">
+                <h3>Get Your Career Match</h3>
+                <p>Take our free career compass personality quiz and get top career options for you.</p>
+            </div>
+            <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+        </div>
+
+        <div class="journey-card">
+            <div class="card-text">
+                <h3>Apply With One Form</h3>
+                <p>One platform to apply to 2000+ esteemed colleges effortlessly.</p>
+            </div>
+            <div class="card-icon"><i class="fas fa-file-signature"></i></div>
+        </div>
+
+        <div class="journey-card">
+            <div class="card-text">
+                <h3>Talk to Admission Experts</h3>
+                <p>Get free personalised expert guidance on colleges & courses.</p>
+            </div>
+            <div class="card-icon"><i class="fas fa-headset"></i></div>
+        </div>
+    </div>
+
+    <div class="journey-actions">
+        <button class="btn-primary-journey">Let's start your application</button>
+        <button class="btn-secondary-journey">Talk to a college expert</button>
+    </div>
+</section>
+
+
+
+
+<section class="ultra-showcase">
+    <div class="glass-vignette"></div>
+
+    <div class="ultra-container">
+        <div class="ultra-image-side">
+            <div class="image-gradient-cover"></div>
+            <img id="ultraImage" src="" alt="Premium Education">
+            
+            <div class="timer-container">
+                <div class="timer-progress" id="timerProgress"></div>
+            </div>
+        </div>
+
+        <div class="ultra-content">
+            <div class="content-slider">
+                
+                <div class="ultra-card active">
+                    <div class="meta-info">01 / FUTURE TECH</div>
+                    <h2>The Future of <br><span>Engineering & AI</span></h2>
+                    <p>Master the world of Quantum Computing and Neural Networks. We partner with top-tier IITs to bring you the pinnacle of technical excellence.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item"><strong>₹52L</strong><span>Highest CTC</span></div>
+                        <div class="stat-item"><strong>400+</strong><span>Labs</span></div>
+                    </div>
+                    <div class="action-row">
+                        <button class="cta-primary">Apply Now</button>
+                        <button class="cta-secondary">View Curriculum</button>
+                    </div>
+                </div>
+
+                <div class="ultra-card">
+                    <div class="meta-info">02 / HEALTHCARE</div>
+                    <h2>Advanced <br><span>Medical Science</span></h2>
+                    <p>From Robotic Surgery to Genomics. Learn in institutes that are redefining global healthcare standards with hands-on hospital training.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item"><strong>100%</strong><span>Clinical Placement</span></div>
+                        <div class="stat-item"><strong>Top 10</strong><span>Ranked Institutes</span></div>
+                    </div>
+                    <div class="action-row">
+                        <button class="cta-primary">Join Medical</button>
+                    </div>
+                </div>
+
+                <div class="ultra-card">
+                    <div class="meta-info">03 / BUSINESS</div>
+                    <h2>Global <br><span>Strategic Leadership</span></h2>
+                    <p>Crafting CEOs for tomorrow. Intensive business immersion programs with Ivy League faculty and international networking modules.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item"><strong>₹38L</strong><span>Avg Package</span></div>
+                        <div class="stat-item"><strong>50+</strong><span>Global Partners</span></div>
+                    </div>
+                    <div class="action-row">
+                        <button class="cta-primary">Explore B-Schools</button>
+                    </div>
+                </div>
+
+                <div class="ultra-card">
+                    <div class="meta-info">04 / LEGAL STUDIES</div>
+                    <h2>Advocacy & <br><span>Corporate Law</span></h2>
+                    <p>Enter the world of Judiciary and Corporate Litigation. Sharpen your skills in Moot Courts designed to mirror High Court environments.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item"><strong>NLUs</strong><span>Top Tier access</span></div>
+                        <div class="stat-item"><strong>95%</strong><span>Placement Rate</span></div>
+                    </div>
+                    <div class="action-row">
+                        <button class="cta-primary">Start Journey</button>
+                    </div>
+                </div>
+
+                <div class="ultra-card">
+                    <div class="meta-info">05 / DESIGN</div>
+                    <h2>Architecture & <br><span>Sustainable Design</span></h2>
+                    <p>Build the cities of the future. Learn sustainable urban planning and modern aesthetics from the world's leading architects.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item"><strong>3D</strong><span>Modern Studios</span></div>
+                        <div class="stat-item"><strong>A+</strong><span>Portfolio Mentorship</span></div>
+                    </div>
+                    <div class="action-row">
+                        <button class="cta-primary">View Projects</button>
+                    </div>
+                </div>
+
+                <div class="ultra-card">
+                    <div class="meta-info">06 / DATA SCIENCE</div>
+                    <h2>Predicting <br><span>The Digital Future</span></h2>
+                    <p>Big Data, Machine Learning, and Analytics. Turn raw information into strategic gold with our specialized data science tracks.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item"><strong>Global</strong><span>Demand</span></div>
+                        <div class="stat-item"><strong>Elite</strong><span>Faculty</span></div>
+                    </div>
+                    <div class="action-row">
+                        <button class="cta-primary">Start Learning</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="custom-nav">
+                <div class="nav-line-container">
+                    <div class="nav-line"></div>
+                </div>
+                <div class="slide-numbers">
+                    <span id="currentNum">01</span> / <span id="totalNum">06</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="college-editorial">
+    <div class="ed-container">
+        
+        <!-- Header Info -->
+        <div class="ed-top-bar">
+            <span>Latest News</span>
+            <h1>Edition 2026: <br>Campus Chronicles</h1>
+        </div>
+
+        <div class="ed-main-grid">
+            
+            <!-- Left Side: Featured Image & Small Gallery -->
+            <div class="ed-visuals">
+                <div class="featured-frame">
+                    <img src="university.jpg" alt="Campus Life">
+                    <p class="caption">The Historic Main Building - Hub of Innovation.</p>
+                </div>
+                <div class="mini-gallery">
+                    <img src="student.jpg">
+                    <img src="mentor.jpg">
+                </div>
+            </div>
+
+            <!-- Middle Side: The Story -->
+            <div class="ed-story">
+                <p class="lead-text">
+                    Humara college sirf ek imarat nahi, balki sapno ki ek udaan hai. Is saal humne AI research aur sustainable architecture mein naye aayam chhuye hain.
+                </p>
+                <div class="article-columns">
+                    <p>
+                        <strong>Academic Excellence:</strong> Is baar humare 95% students ne global firms mein apni jagah banayi hai. Nayi robotic labs aur smart classrooms ne seekhne ka tarika badal diya hai.
+                    </p>
+                    <p>
+                        <strong>Cultural Heritage:</strong> Annual fest 'Aura' ne is baar 50 se zyada colleges ko host kiya. Music, art aur technology ka aisa sangam pehle kabhi nahi dekha gaya.
+                    </p>
+                </div>
+                <button class="btn-minimal">Read Full Chronicles —</button>
+            </div>
+
+            <!-- Right Side: Quick Stats/Insights -->
+            <div class="ed-sidebar">
+                <div class="insight-box">
+                    <h3>Voices of Campus</h3>
+                    <p>"Yahan ka mahaul aapko har din kuch naya karne ke liye prerit karta hai."</p>
+                    <span>— Aryan Sharma, Student Council</span>
+                </div>
+                <div class="insight-box">
+                    <h3>Next Event</h3>
+                    <p>Global Alumni Meet - Oct 2026</p>
+                    <a href="#">Register Now</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+<!-- Font Awesome for Social Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="footer.css">
+
+<!-- Reusable Footer Component -->
+<college-footer></college-footer>
+
+<button id="scrollTopBtn">
+    ↑
+</button>
+<script src="footer.js"></script>
+<script src="script.js"></script>
+
+
+    <script src="header.js"></script>
+</body>
+</html>
